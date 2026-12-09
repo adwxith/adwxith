@@ -4,7 +4,7 @@
 
 **Backend Engineer** · Secure Enterprise Systems · Web3
 
-Kannur, Kerala, India 🇮🇳
+Kannur, Kerala, India
 
 <a href="mailto:adwaithsajeev64@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
@@ -16,16 +16,15 @@ Kannur, Kerala, India 🇮🇳
 
 ## About
 
-Backend developer building secure, scalable, multi-tenant enterprise applications with Node.js, Express.js, and SAP BTP. I care about clean API design, system architecture, and data security, and I'm exploring Web3 and smart contract development alongside my backend work.
+Backend developer focused on building secure, scalable enterprise applications with Node.js, Express.js, and SAP BTP. I enjoy clean API design, thoughtful system architecture, and writing software that is dependable in production. Currently expanding into Web3 and smart contract development.
 
-## Focus Areas
+## What I Do
 
-| | |
-|---|---|
-| 🏗️ **Backend Architecture** | Multi-tenant REST APIs, system design, database optimization |
-| 🔐 **Application Security** | Encryption and key management, RBAC, multi-factor authentication |
-| ☁️ **Cloud & DevOps** | SAP BTP, CI/CD pipelines, Docker |
-| ⛓️ **Web3** | Smart contracts with Solidity, dApp integration with Ethers.js |
+- **Backend Development:** Designing and building reliable APIs and services for enterprise applications.
+- **Scalable Systems:** Architecting multi-user platforms with well-structured databases and strong performance.
+- **Security:** Building secure login, access control, and data protection into the applications I work on.
+- **Cloud & Delivery:** Deploying and maintaining applications on SAP BTP using Docker and CI/CD.
+- **Web3:** Exploring smart contracts and blockchain integration.
 
 ## Tech Stack
 
@@ -48,26 +47,3 @@ Backend developer building secure, scalable, multi-tenant enterprise application
 **AI / ML**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-
-## GitHub Stats
-
-<div align="center">
-
-![](https://github-readme-stats.shion.dev/api?username=adwxith&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=adwxith&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-![](https://streak-stats.demolab.com/?user=adwxith&theme=tokyonight&hide_border=false)
-
-![](https://github-profile-trophy.vercel.app/?username=adwxith&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-</div>
-
----
-
-<div align="center">
-
-[![](https://komarev.com/ghpvc/?username=adwxith&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</div>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
